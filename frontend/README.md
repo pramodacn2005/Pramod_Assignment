@@ -1,6 +1,6 @@
-# Task-Tracker Frontend
+# Candidate Matcher Frontend
 
-React frontend for the Task-Tracker candidate-job matching system.
+React frontend for the Candidate Matcher candidate-job matching system.
 
 ## Setup
 
@@ -30,6 +30,8 @@ npm run build
 - Candidate matching with detailed score breakdowns
 - Expandable candidate cards with skill highlights
 - Sample job loading for quick testing
+
+
 
 
 

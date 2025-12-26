@@ -1,10 +1,10 @@
-# Task-Tracker
+# Candidate Matcher
 
 A full-stack candidate-job matching system that demonstrates backend reasoning and modern frontend UI/UX.
 
 ## Project Overview
 
-Task-Tracker is a production-minded candidate matching system that combines:
+Candidate Matcher is a production-minded candidate matching system that combines:
 - **Rule-based scoring engine** for deterministic ranking
 - **Rule-based skill matching** using normalization and text matching
 - **Modern React frontend** with clean, intuitive UI

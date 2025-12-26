@@ -1,5 +1,5 @@
 """
-FastAPI entry point for the Task-Tracker candidate-job matching system.
+FastAPI entry point for the Candidate Matcher candidate-job matching system.
 """
 
 from fastapi import FastAPI, HTTPException
@@ -10,7 +10,7 @@ from scorer import rank_candidates
 from data import CANDIDATES, SAMPLE_JOB, SAMPLE_JOB_2
 
 app = FastAPI(
-    title="Task-Tracker API",
+    title="Candidate Matcher API",
     description="Candidate-Job Matching System",
     version="1.0.0"
 )
@@ -62,7 +62,7 @@ class MatchResponse(BaseModel):
 @app.get("/")
 def root():
     """Health check endpoint."""
-    return {"message": "Task-Tracker API is running", "version": "1.0.0"}
+    return {"message": "Candidate Matcher API is running", "version": "1.0.0"}
 
 
 @app.get("/api/candidates")

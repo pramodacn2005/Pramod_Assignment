@@ -1,6 +1,6 @@
 # Declaration
 
-## Project: Task-Tracker
+## Project: Candidate Matcher
 
 Full-stack candidate-job matching system demonstrating backend reasoning and modern frontend UI/UX.
 

@@ -65,8 +65,8 @@ export default function Dashboard() {
     <div className="dashboard">
       <header className="dashboard-header">
         <div>
-          <h1>Task-Tracker</h1>
-          <p className="subtitle">Candidate-Job Matching System</p>
+          <h1>Candidate Matcher</h1>
+          <p className="subtitle">Intelligent Job Matching System</p>
         </div>
       </header>
 

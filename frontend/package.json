@@ -1,5 +1,5 @@
 {
-  "name": "task-tracker-frontend",
+  "name": "candidate-matcher-frontend",
   "private": true,
   "version": "1.0.0",
   "type": "module",
@@ -17,6 +17,8 @@
     "vite": "^5.0.0"
   }
 }
+
+
 
 
 
